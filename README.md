@@ -1,5 +1,11 @@
 # EcoRide — Plateforme de covoiturage écologique
 
+> **Ancienne version (projet pédagogique).** Ce dépôt contient la première version d'EcoRide,
+> réalisée pendant ma formation. Elle n'est plus développée et reste ici comme archive.
+> **La version actuelle est EcoRide V2** : code sur
+> [Moussa-data/covoiturage-ecoride](https://github.com/Moussa-data/covoiturage-ecoride),
+> site en bêta sur [moussa.alwaysdata.net](https://moussa.alwaysdata.net).
+
 Projet réalisé dans le cadre de l’ECF Développeur Web et Web Mobile.
 
 ## 🚀 Fonctionnalités
